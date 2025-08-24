@@ -445,11 +445,3 @@ Add these to your `package.json` if not present:
 ## 📜 License
 
 MIT — free for personal & commercial use. Attribution appreciated.
-
----
-
-## 📦 Ready‑to‑Use Repo Name
-
-**React.js Animation Website**
-
-> Clone this README into your GitHub repo as `README.md`, paste the *GitHub Description*, and push the scaffold. Replace content and assets as you build your animations.
